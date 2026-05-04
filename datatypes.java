@@ -1,5 +1,5 @@
 public class datatypes{
-        //instance variable
+        //static variables
        static  int money;
        static  double values;
         static boolean decisions;
@@ -37,7 +37,9 @@ public class datatypes{
         System.out.println(datatypes.money);
         System.out.println(datatypes.values);
         System.out.println(datatypes.decisions);
-
+            //tip:do not write statements like println dircly in class,write them in methods,constructors,...
+            //boolean initialization do not use "" if we use
+            //it makes a boolean value into a string value
 
         }
 }
