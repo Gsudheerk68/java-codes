@@ -15,6 +15,15 @@ public class operators {
         //instanceof operator:checks object type
         String name="sudheer";
         System.out.println(name instanceof String);
+        //precedence of operators high to low
+        /*unary operators:++,--
+        arithmetic *,/,%
+        arithmetic +,-
+        relational :> <
+        ==,!=
+        && ||
+        +=,-=
+        */
 
     }
 }
