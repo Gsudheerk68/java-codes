@@ -21,8 +21,8 @@ public class operators {
         arithmetic +,-
         relational :> <
         ==,!=
-        && ||
-        +=,-=
+        && || logical operators
+        +=,-= assignmemnt operators
         */
 
     }

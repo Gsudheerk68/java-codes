@@ -1,11 +1,12 @@
 public class variables{
-    //instance variables
+    //instance variables:use this variable when the value differes for each object,can access using this.variablename/objectname.variablename
     String name="sudheer";
-   //staic variable 
+   //staic variable :use this varible when value is to be shared acress all objects,simply this are related to entire class.can acess using classname.variablename
    static int marks=9;
     //static int marks=11;
+    //priority-order:1.local variable2.instance variable 3.static variabels
     void display(){
-      //local variable 
+      //local variable:this variable can be accessed/manipulate within the this method only 
         int marks=10;
         System.out.println(marks);
     }
